@@ -11,3 +11,6 @@ Man kann jederzeit eine Auswertung bis zur dargestellten Runde bekommen.
 Es ist jederzeit möglich eine oder mehrere bereits erzeugte Runden vor oder zurück zu gehen.
 Ein Backup des Turniers oder der Spieler ist immer möglich und sollte auch ausgiebig genutzt werden.
 Vom SchachTurnierBastler werden automatisch Backups des Turniers nach dem Erzeugen einer neuen Runde gemacht.
+
+Sollten Sie Kommentare, Anregungen oder Verbesserungsvorschläge haben, benachrichtigen Sie mich doch einfach unter
+christian@myoggradio.org.
