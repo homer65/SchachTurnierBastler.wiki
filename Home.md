@@ -6,5 +6,6 @@ Die erste Runde wird sofort festgelegt.
 Nachdem die Ergebnisse einer Runde eingetragen wurden, kann die nächste Runde generiert werden.
 Das Generieren einer Runde dauert eine gewisse Zeit, da hier sehr viele Runden zufällig erzeugt und bewertet werden.
 Eine neue Runde, für die noch keine Ergebnisse eingetragen wurden, kann storniert werden.
+Ausnahme: Die erste Runde darf nicht storniert werden.
 Man kann jederzeit eine Auswertung bis zur dargestellten Runde bekommen.
 Es ist jederzeit möglich eine oder mehrere bereits erzeugte Runden vor oder zurück zu gehen.
