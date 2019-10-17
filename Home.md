@@ -1,0 +1,1 @@
+SchachTurnierBastler dient zur Verwaltung von Schach Turnieren ähnlich dem Schweizer System.
