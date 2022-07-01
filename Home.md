@@ -1,4 +1,4 @@
-SchachTurnierBastler kurz STB
+SchachTurnierBastler kurz STB.
 STB dient zur Verwaltung von Schach Turnieren ähnlich dem Schweizer System. 
 Wichtig: Die Software ist noch im frühen Stadium der Entwicklung. 
 Wichtig: Sie sollte nur für vereinsinterne Turniere mit höchstens 50 Teilnehmern genutzt werden. 
